@@ -141,7 +141,7 @@ Add project screenshots in this section before submission.
 
 ## 👨‍💻 Author
 
-Meet Yadav
+Bhavisay yadav
 
 Web Development I Lab - Capstone Project
 
